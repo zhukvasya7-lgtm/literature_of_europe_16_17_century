@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theatrum Mundi — Театр Мира (XVII век)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+    <header>
+        <div class="title-block">
+            <h1>Theatrum Mundi</h1>
+            <span>Вечер <span id="day-num">1</span> из 4 • Европа XVII века</span>
+        </div>
+        <div class="stats-bar">
+            <div class="stat">
+                <span class="stat-label">Казна (Экю)</span>
+                <span class="stat-value" id="stat-gold">50</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Слава в народе</span>
+                <span class="stat-value" id="stat-fame">50</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Милость Короны</span>
+                <span class="stat-value" id="stat-crown">50</span>
+            </div>
+        </div>
+    </header>
+
+    <main id="game-screen">
+        <div class="client-card">
+            <div class="client-header">
+                <span class="client-name" id="client-name">Загрузка...</span>
+                <span class="client-era" id="client-era">Эпоха</span>
+            </div>
+            <p class="client-request" id="client-request">...</p>
+            <p class="client-hint" id="client-hint">...</p>
+        </div>
+
+        <div class="play-builder">
+            <div class="column">
+                <h3>1. Эстетика и Канон</h3>
+                <div id="col-genre"></div>
+            </div>
+            <div class="column">
+                <h3>2. Главный Герой</h3>
+                <div id="col-hero"></div>
+            </div>
+            <div class="column">
+                <h3>3. Развязка (Троп)</h3>
+                <div id="col-ending"></div>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button id="btn-stage" disabled onclick="stagePlay()">Поднять занавес!</button>
+        </div>
+
+        <div class="result-box" id="result-box">
+            <h4 id="res-title">Реакция публики</h4>
+            <p id="res-text"></p>
+            <div class="result-effects" id="res-effects"></div>
+            <button id="btn-next" onclick="nextTurn()">Следующий вечер</button>
+        </div>
+    </main>
+</div>
+
+<script src="script.js" onerror="alert('Не найден script.js')"></script>
+</body>
+</html>
